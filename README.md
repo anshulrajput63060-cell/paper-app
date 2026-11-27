@@ -19,3 +19,4 @@ Double-click `Start-PaperStudio.bat` (or run `npm.cmd run dev` in this folder) a
 7. **Export & Print**:
    - **Export Word (`.docx`)** with real tables, right-aligned marks, logo, and formatting.
    - **Print / Save PDF** in **Standard A4 (1-Up)** or **2-Up Half-Sheet Landscape** (prints 2 papers per A4 sheet to save paper!).
+"# paper-app" 
